@@ -327,7 +327,7 @@ Confirmar la operación cuando el instalador lo solicite.
 
 ### Español
 
-- [Aprende Rust Minudev](https://www.youtube.com/watch?v=WMeM7-JswKQ/
+- [Aprende Rust Minudev](https://www.youtube.com/watch?v=WMeM7-JswKQ/)
 
 ### Ingles
 
